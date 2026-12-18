@@ -1,0 +1,72 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Test, lint & coverage caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets, private keys & licenses (STRICT BLOCK)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+license.lic
+kaggle.json
+client_secret*.json
+id_rsa
+id_ed25519
+
+# Runtime databases, user data, backups & logs
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+*.bak
+*.habackup
+*.tar.zst
+*.har
+user_data_dir/
+analytics_spill/
+logs/
+*.log
+bug_bundles/
+
+# Heavy ML models & packaged binaries
+*.onnx
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.pkl
+*.exe
+*.msi
+*.nupkg
+
+# Worktrees, IDE & Windows OS noise
+.worktrees/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+~/
+
+# Explicitly tracked governance files
+!pyproject.toml
+!PROGRESS.md
+!locks/*.lock
